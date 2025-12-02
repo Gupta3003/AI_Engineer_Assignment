@@ -2,7 +2,6 @@
 Task_1/venv_task1
 Task_2/venv_task2
 Task_3/venv_task3
-
 # Ignore Enviromental Variable
 Task3/.env
 
